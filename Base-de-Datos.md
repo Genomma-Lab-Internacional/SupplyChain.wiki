@@ -7,6 +7,8 @@ Cada proveedor tiene su propia base de datos individual, la cual cuenta con las 
 * `ID_<Nombreproveedor>` = `ID_Albek` (**int**)
 * `SKUA` = `8000001C` (**varchar(255)**)
 * `descripcion` = "suerox tapa" (**varchar(255)**)
-* `cantidad` = `1500` (int)
+* `cantidad` = `1500` (**int**)
 * `provider` = `Albek` (**varchar(255)**)
 * `created_at` = `2020-01-01 17:38:17` (**timestamps**)
+
+Se cuenta también con una tabla llamada **MasterInventario** en la cual viven todos inventarios de cada uno de los proveedores.
