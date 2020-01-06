@@ -1,7 +1,7 @@
-En el buscador de windows escribir RDP y seleccionar el programa llamado conexión a escritorio remoto
+En el buscador de Windows escribir `RDP` y seleccionar el programa llamado `Conexión a Escritorio Remoto`
 
-**IP**: 184.72.74.45
+**IP**: `184.72.74.45`
 
-**usuario**: Administrator
+**usuario**: `Administrator`
 
-**contraseña**: H8_G3n0mm4L4b
+**contraseña**: `H8_G3n0mm4L4b`
