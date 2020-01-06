@@ -5,3 +5,9 @@ En el buscador de Windows escribir `RDP` y seleccionar el programa llamado `Cone
 **usuario**: `Administrator`
 
 **contraseña**: `H8_G3n0mm4L4b`
+
+Este servicio se encuentra alojado en `AWS` (Amazon Web Services) en el servicio `EC2` (Elastic Cloud Computing) con los siguientes datos:
+
+**name**: `SupplyChain`
+
+**instance**: `Streamline`
